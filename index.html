@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>یلدات مبارک 🍉</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#fff4ec;--bg2:#ffd9cf;--fg:#42101f;--muted:#8a4c58;--accent:#d11a3c;--on-accent:#fff;--rind:#2e9b55;--flesh1:#ff6f84;--flesh2:#e0213f;--card:rgba(255,255,255,.65);--no:rgba(66,16,31,.1);--star:#d11a3c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg1:#0b0a26;--bg2:#2d0f30;--fg:#fff2ec;--muted:#e8bcc6;--accent:#ff5470;--on-accent:#3a0512;--rind:#4cc77a;--card:rgba(255,255,255,.08);--no:rgba(255,242,236,.12);--star:#ffe9a8;color-scheme:dark}}
+*{box-sizing:border-box}
+html{height:100%}
+body{margin:0;min-height:100%;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--fg);font-family:Vazirmatn,Tahoma,system-ui,sans-serif;overflow-x:hidden;position:relative}
+main{max-width:420px;margin:0 auto;min-height:100vh;padding:20px 20px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:2}
+.slice{position:relative;width:210px;height:105px;margin-bottom:26px;animation:sway 3.4s ease-in-out infinite;transform-origin:50% 100%}
+.slice .rind{position:absolute;inset:0;border-radius:0 0 105px 105px;background:var(--rind)}
+.slice .white{position:absolute;left:9px;right:9px;top:0;bottom:9px;border-radius:0 0 96px 96px;background:#f3f7e6}
+.slice .flesh{position:absolute;left:19px;right:19px;top:0;bottom:19px;border-radius:0 0 86px 86px;background:radial-gradient(circle at 50% 0,var(--flesh1),var(--flesh2))}
+.slice i{position:absolute;width:7px;height:12px;border-radius:50%;background:#2a0a12}
+@keyframes sway{50%{transform:rotate(3deg)}}
+.tag{font-size:14px;letter-spacing:.5px;color:var(--muted);margin-bottom:6px}
+h1{font-size:36px;font-weight:900;line-height:1.35;margin:0 0 10px}
+.sub{font-size:17px;line-height:1.9;color:var(--muted);margin:0}
+.card{width:100%;margin-top:24px;padding:22px 16px 20px;border-radius:26px;background:var(--card);backdrop-filter:blur(6px);box-shadow:0 8px 30px rgba(120,20,50,.15)}
+.q{font-size:22px;font-weight:700;margin:0 0 18px}
+.btns{position:relative;display:flex;gap:16px;align-items:center;justify-content:center;min-height:100px}
+button{font-family:inherit;border:0;border-radius:999px;cursor:pointer;color:var(--fg);transition:transform .25s}
+button:active{transform:scale(.94)}
+.yes{background:var(--accent);color:var(--on-accent);font-weight:900;font-size:24px;padding:16px 42px;box-shadow:0 8px 22px rgba(209,26,60,.4);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 8px 34px rgba(209,26,60,.7)}}
+.no{background:var(--no);font-size:16px;padding:10px 24px}
+.pick{flex:1;padding:18px 8px;font-size:20px;font-weight:700;background:var(--no);border-radius:22px}
+.pick b{display:block;font-size:44px;margin-bottom:4px}
+.msg{min-height:30px;margin-top:14px;font-size:18px;font-weight:700;color:var(--accent);line-height:1.8}
+.hidden{display:none}
+.s,.c{position:fixed;pointer-events:none}
+.s{width:3px;height:3px;border-radius:50%;background:var(--star);z-index:1;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(1.8)}}
+.c{top:-30px;font-size:26px;z-index:3;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.slice,.yes,.s{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="slice" id="slice"><div class="rind"></div><div class="white"></div><div class="flesh"></div></div>
+  <div class="tag">بلندترین شب سال 🌙</div>
+  <h1>یلدات مبارک</h1>
+  <p class="sub" id="sub">یه سوال کوچولو دارم، قول می‌دم زیاد طول نکشه</p>
+
+  <div class="card" id="c1">
+    <div class="q">یلدا رو دوست داری؟ 🍉</div>
+    <div class="btns" id="b1"><button class="yes" id="yes">آره 😍</button><button class="no" id="no">نه</button></div>
+    <div class="msg" id="m1"></div>
+  </div>
+
+  <div class="card hidden" id="c2">
+    <div class="q">خب، انار یا هندونه؟</div>
+    <div class="btns"><button class="pick" id="pw"><b>🍉</b>هندونه</button><button class="pick" id="pp"><b>🔴</b>انار</button></div>
+    <div class="msg" id="m2"></div>
+  </div>
+
+  <div class="card hidden" id="c3">
+    <div class="q">یه آرزو برات دارم 💗</div>
+    <div class="msg" id="wish" style="font-size:19px;min-height:90px"></div>
+  </div>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},tries=0;
+(function(){for(var i=0;i<40;i++){var s=document.createElement('div');s.className='s';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=(Math.random()*3)+'s';s.style.animationDuration=(2+Math.random()*3)+'s';document.body.appendChild(s)}})();
+(function(){var st=[[48,70],[70,52],[92,60],[118,52],[140,70],[100,35],[75,30],[125,32]];st.forEach(function(p){var s=document.createElement('i');s.style.left=p[0]+'px';s.style.top=p[1]+'px';s.style.transform='rotate('+(Math.random()*40-20)+'deg)';$('slice').appendChild(s)})})();
+function confetti(list){for(var i=0;i<50;i++){var s=document.createElement('div');s.className='c';s.textContent=list[i%list.length];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(3+Math.random()*3)+'s';s.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(s);setTimeout(function(x){x.remove()},9000,s)}}
+var lines=["وا! دستت رسید؟ 😅","دکمه‌ی «نه» فرار کرد 🏃💨","گرفتنش سخته‌ها 😏","بیخیال، بزن «آره» 🥰","خب دیگه، خودم برش داشتم 😌"];
+function dodge(e){
+  e.preventDefault();
+  var no=$('no');
+  if(tries>=4){no.classList.add('hidden');$('m1').textContent=lines[4];$('yes').style.fontSize='30px';return}
+  $('m1').textContent=lines[tries];tries++;
+  var x=(Math.random()*180-90),y=(Math.random()*70-35);
+  no.style.transform='translate('+x+'px,'+y+'px)';
+  $('yes').style.transform='scale('+(1+tries*.06)+')';
+}
+$('no').addEventListener('pointerdown',dodge);
+$('no').addEventListener('click',function(e){e.preventDefault()});
+$('yes').onclick=function(){
+  $('c1').classList.add('hidden');$('c2').classList.remove('hidden');
+  $('sub').textContent='می‌دونستم دوستش داری 😌';confetti(["🌙","✨","🍉","🔴"]);
+};
+function wish(e){
+  var m=e==='w'?'هندونه‌ی شیرین، مثل خودت 🍉':'انار، دونه‌دونه‌ی شادی، مثل تو 💗';
+  $('m2').textContent='انتخاب قشنگی بود! '+m;
+  confetti(e==='w'?["🍉","✨","🌙"]:["🔴","💗","✨"]);
+  setTimeout(function(){
+    $('c2').classList.add('hidden');$('c3').classList.remove('hidden');
+    var t='آرزو می‌کنم هر شبت به روشنی یلدا باشه و هر روزت به شیرینی انار. یلدات مبارک 🌙💗',i=0,el=$('wish');
+    var iv=setInterval(function(){el.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(iv)},55);
+    confetti(["💗","🌙","✨"]);
+  },1800);
+}
+$('pw').onclick=function(){wish('w')};
+$('pp').onclick=function(){wish('p')};
+</script>
+</body>
+</html>
